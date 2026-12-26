@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o brisol-android (1).zip -d projeto
+      - run: unzip -o brisol*.zip -d projeto
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
